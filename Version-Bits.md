@@ -1,5 +1,5 @@
 Version is stored as a 32-bit number
-```
+```plain
  Offset | Length | Value
 --------|--------+-------
      28 |      4 | Major (tens)
@@ -13,7 +13,7 @@ Version is stored as a 32-bit number
 ```
 
 ### Stage
-```
+```plain
  1: Development
  2: Alpha
  3: Beta
