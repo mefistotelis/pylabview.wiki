@@ -50,5 +50,5 @@ This block is compressed
       * | string  | Content
 ```
 
-### Icon
+### icl8
 See [[Icon]]
