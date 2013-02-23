@@ -16,7 +16,7 @@ Font count of the following:
       4 | uint32  | id?
       2 |         | Size
       1 |         | ? 04
-      1 | uint8   | [Style (see below)](#Style)
+      1 | uint8   | Style (see below)
       4 |         | ?
       2 |         | ?
       2 |         | ?
