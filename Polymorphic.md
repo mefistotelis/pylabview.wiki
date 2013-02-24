@@ -51,7 +51,7 @@ At the end:
 ***
 
 <a name="wiki-CPSP" />
-### CPST
+### CPSP
 ```plain
  Length | Type    | Value
 --------+---------+-------
