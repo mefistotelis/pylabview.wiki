@@ -6,7 +6,7 @@
 
 <a name="wiki-BDH_" />
 ### BDHb, BDHc
-<b>B</b>lock <b>D</b>ata ?  
+<b>B</b>lock <b>D</b>iagram ?  
 Compressed
 
 ```plain
@@ -20,7 +20,7 @@ Compressed
 
 <a name="wiki-BDPW" />
 ### BDPW
-<b>B</b>lock <b>D</b>ata <b>P</b>ass<b>w</b>ord
+<b>B</b>lock <b>D</b>iagram <b>P</b>ass<b>w</b>ord
 ```plain
  Length | Type    | Value
 --------+---------+-------
@@ -33,7 +33,7 @@ Compressed
 
 <a name="wiki-BDSE" />
 ### BDSE
-4 bytes
+<b>B</b>lock <b>D</b>iagram  
 
 ```plain
  Length | Type    | Value
