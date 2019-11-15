@@ -1,7 +1,7 @@
 ### Table of Content
 
 * [General structure](#General-structure) 
-* [File Header](#File-Header) 
+* [RSRC Header](#RSRC-Header) 
 * [Blocks Info](#Blocks-Info) 
 * [Block Header](#Block-Header) 
 * [Block Section Info](#Block-Section-Info) 
@@ -46,10 +46,12 @@ The RSRC file contains two identical RSRC headers. Data for sections of each blo
 +---------------------+
 ```
 
-Reading the file starts with finding second RSRC header (pointed to by size in 1st RSRC Header). Then reading Block Info and Block Headers. The Block Headers contain offset to list of Section Infos for each block, and the count of section within each block. Then Section Info structures can be parsed, and these contain offsets within the first RSRC to the Block Section Data.
+Reading the file starts with finding second RSRC header (pointed to by size in 1st RSRC Header). Then reading Block Info and Block Headers. The Block Headers contain offset to list of Section Infos for each block, and the count of sections within each block. Then Section Info structures can then be parsed, and these contain offsets, within the first RSRC, to the Block Section Data. There, the real data is stored.
+
+It is not fully known why there is the division to sections. Each section of a block seem to contain alternative data for that block. The idea seem to be that a loading program selects the section which matches its environment, and ignores other sections in specific block.
 
 
-### File Header
+### RSRC Header
 
 offset: 0
 
