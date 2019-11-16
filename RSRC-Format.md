@@ -71,6 +71,7 @@ offset2: _RSRC Data Offset_ + _RSRC Data Size_
       4 | uint32  | RSRC Info Size
       4 | uint32  | RSRC Data Offset
       4 | uint32  | RSRC Data Size
+```
 
 ### Block Info List Header
 
